@@ -1,0 +1,5 @@
+# talk.cuts — a sample cut-list: keep three moments from a 3-minute talk.
+# Format: START END [label]   (timestamps: SS, MM:SS, or HH:MM:SS, with optional .mmm)
+0:05    0:18    hook
+1:02    1:30    live demo
+2:40    2:55    call to action
