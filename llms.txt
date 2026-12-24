@@ -1,0 +1,25 @@
+# cutlist
+
+> Declarative keep-list → ffmpeg cut commands + timeline: deterministic video trimming, stdlib-only. Turn a declarative keep-list, in/out timestamps carved out of one source video, into a ready ffmpeg cut command, plus a timeline of where each kept segment lands and a report of the dropped gaps.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Use](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md#use): A cut-list says which parts to keep; everything between them is a gap that gets dropped.
+- [Timestamps](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md#timestamps): SS, SS.mmm, MM:SS, MM:SS.mmm, HH:MM:SS, or HH:MM:SS.mmm, or plain seconds as a number. 1:30 is 90s; 01:02:03.250 is 3723.25s.
+- [Cut-list file format](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md#cut-list-file-format): Blank lines and # comments are ignored; the label is the rest of the line.
+- [Model](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md#model): A segment is a source [start, end) in seconds. The output is the segments concatenated in list order, so output_duration = Σ durations (overlapping keeps are emitted as written
+- [Develop](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/README.md#develop): Pure stdlib (dataclasses, argparse, json). No runtime dependencies.
+
+## Parts
+
+- [cli.py](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/cutlist/cli.py): cutlist CLI, turn a declarative keep-list into an ffmpeg cut + timeline. File cutlist/cli.py.
+- [core.py](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/cutlist/core.py): Declarative video cut-list planning, deterministic, pure-stdlib core. File cutlist/core.py.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/cutlist/blob/main/graph/connections.jsonl): what belongs to what

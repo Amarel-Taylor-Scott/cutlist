@@ -1,0 +1,10 @@
+{"from": "github:Amarel-Taylor-Scott/cutlist/README.md#cut-list-file-format", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/README.md#develop", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/README.md#model", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/README.md#timestamps", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/README.md#use", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/cutlist", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/cutlist/cli.py", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/cutlist/core.py", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/examples", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/cutlist/tests", "to": "github:Amarel-Taylor-Scott/cutlist", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
